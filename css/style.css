@@ -1,0 +1,85 @@
+*{
+	font-family: verdana;
+
+}
+
+
+body{
+    background-color:#B232C2 ;
+}
+.container{
+    background-color: white;
+    width: 80%;
+    margin: auto;/*centrar container*/
+    overflow: hidden;/*limpiar floats*/
+}
+header{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    
+}
+
+header .menu ul{
+	/*quitar los puntos*/
+    list-style: none;/*quitar puntos de lista*/
+}
+header nav ul li{
+    float: left;       /*bloque uno al lado del otro*/
+   
+}
+header nav ul li a{
+		/*otra forma de quitar los puntos*/
+    text-decoration: none;    /*quitar rayitas de subrayado*/
+    background-color: rgb(255, 255, 255);
+    display: inline-block;/*convertir a bloque*/
+     padding: 16px;     /*espacio entre los bloques y tamaño*/
+     color: black;
+}
+header nav ul li a:hover{
+    background-color: rgb(0,0,0);   /*color(negro) cuando pasamos por los bloques*/
+    color: white;
+}
+.image img{
+	width: 100%;
+}
+.post article{
+	padding: 10px;
+	text-align: justify;
+	font-size: 18px;    /*tamaño de la letra de articulo */
+}
+footer{
+	background-color: black;
+	text-align: center;
+	color:white;
+	padding: 30px;
+}
+
+main{
+	width: 70%;
+	float:left;
+	background-color: yellow;
+}
+aside{
+	width: 30%;
+	float: left;
+	background-color: blue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
